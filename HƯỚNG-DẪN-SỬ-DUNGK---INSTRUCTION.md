@@ -2,6 +2,7 @@ HƯỚNG DẪN SỬ DỤNG BOT SISI
 (English version below)
 
 Danh sách các lệnh đối với chủ tọa (@chair):
+
 `$rollcall` - Dùng để điểm danh các đại biểu (@delegate) trong group
 
 `$startraise [time]` - (lưu ý không có cặp dấu [ ] nếu không có time thì thời gian tự động sẽ là 15 giây) - Ví dụ: startraise 10
