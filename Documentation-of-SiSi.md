@@ -25,7 +25,7 @@ First thing I need to tell you how to deploy Python program with source code.
 
 -------------------<>----------------------
 
-Please mail me in case that you make error: 
+Please mail me in case that you catch an error: 
 vtd.hcmus@gmail.com
 
 [BUGS ON SISIAPPLICATION] - [{YOUR ORGANIZATION'S NAME}]
