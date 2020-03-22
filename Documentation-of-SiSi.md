@@ -16,9 +16,9 @@ First thing I need to tell you how to deploy Python program with source code.
 
 5. Go to Discord server by this [link](https://discordapp.com/api/oauth2/authorize?client_id=688322041836732568&permissions=2147483127&scope=bot). Accept all requirements.
 
-5a. Create 3 roles with name @admin, @delegate, @chair.
+6. Create 3 roles with name @admin, @delegate, @chair.
 
-6.Go to the folder /sisiapplication/App/ and run Command Prompt on that folder.
+7. Go to the folder /sisiapplication/App/ and run Command Prompt on that folder.
     type `main.py` to start connected with our BOT.
 
 ->type $hello on your commitee's main text channel. and now using following HELP.txt file
