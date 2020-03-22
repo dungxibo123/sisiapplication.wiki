@@ -3,7 +3,7 @@ HƯỚNG DẪN SỬ DỤNG BOT SISI
 
 Danh sách các lệnh đối với chủ tọa (@chair):
 $rollcall - Dùng để điểm danh các đại biểu (@delegate) trong group
-$startraise [time] - (lưu ý không có cặp dấu [ ] nếu không có time thì thời gian tự động sẽ là 15 giây) - Ví dụ: $startraise 10
+$startraise [time] - (lưu ý không có cặp dấu [ ] nếu không có time thì thời gian tự động sẽ là 15 giây) - Ví dụ: startraise 10
 $startvote - Bắt đầu một cuộc bỏ phiếu (chỉ có các @delegate được bỏ phiếu)
 $invite @[QUỐC GIA] - Cung cấp quyền nói cho một quốc gia (BOT sẽ tự động dừng tắt âm đại biểu (@delegate) đại diện cho quốc gia này) - Ví dụ: $invite @Viet Nam
 $over @{QUỐC GIA} - Tắt âm đại biểu (@delegate) đại diện cho quốc gia được nhắc tới - Ví dụ: $over @Viet Nam (thường là kết thúc phần phát biểu của đại biểu đến từ quốc gia hiện đang có quyền phát biểu)
